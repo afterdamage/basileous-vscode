@@ -1,6 +1,6 @@
-<p align="center"><img src="images/icon.png" width="128" alt="Basileous"></p>
+<p align="center"><img src="images/icon.png" width="128" alt="Basileous Theme"></p>
 
-<h1 align="center">Basileous for Visual Studio Code</h1>
+<h1 align="center">Basileous Theme for Visual Studio Code</h1>
 
 <p align="center">An oxblood-and-blood dark theme, with a stained-cream light companion.</p>
 
@@ -16,7 +16,7 @@ Basileous comes in two variants:
 ### Marketplace
 
 1. Open **Extensions** (`Ctrl+Shift+X`).
-2. Search for **Basileous**.
+2. Search for **Basileous Theme**.
 3. Click **Install**.
 4. Choose the variant with `Ctrl+K Ctrl+T`.
 
