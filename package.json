@@ -1,0 +1,55 @@
+{
+  "name": "basileous",
+  "displayName": "Basileous",
+  "description": "An oxblood-and-blood dark theme, with a stained-cream light companion.",
+  "version": "1.0.0",
+  "publisher": "afterdamage",
+  "author": "Vasil Vasilev",
+  "license": "MIT",
+  "icon": "images/icon.png",
+  "galleryBanner": {
+    "color": "#150c0d",
+    "theme": "dark"
+  },
+  "homepage": "https://basileous.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/afterdamage/basileous-vscode"
+  },
+  "bugs": {
+    "url": "https://github.com/afterdamage/basileous-vscode/issues"
+  },
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "keywords": [
+    "basileous",
+    "theme",
+    "dark",
+    "light",
+    "red",
+    "oxblood",
+    "color-theme"
+  ],
+  "scripts": {
+    "build": "python3 scripts/generate.py themes",
+    "package": "npm run build && vsce package"
+  },
+  "contributes": {
+    "themes": [
+      {
+        "label": "Basileous Dark",
+        "uiTheme": "vs-dark",
+        "path": "./themes/basileous-dark-color-theme.json"
+      },
+      {
+        "label": "Basileous Light",
+        "uiTheme": "vs",
+        "path": "./themes/basileous-light-color-theme.json"
+      }
+    ]
+  }
+}
